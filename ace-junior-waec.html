@@ -285,6 +285,80 @@
   .sibs{display:flex;gap:12px;flex-wrap:wrap;}
   .sibs a{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:600;color:var(--navy);font-size:14.5px;}
   .sibs img{width:32px;height:32px;border-radius:8px;}
+
+  /* ---------- share buttons (29 Nov 2026) ---------- */
+  .sharebtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:600 14.5px 'Work Sans',sans-serif;cursor:pointer;transition:background .15s,color .15s;}
+  .sharebtn:hover{background:var(--navy);color:#fff;}
+  .sharebtn.sm{min-height:36px;padding:6px 12px;font-size:13.5px;}
+  .sharebtn.sm svg{width:15px;height:15px;}
+  .sharebtn.onDark{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;}
+  .sharebtn.onDark:hover{background:#fff;color:var(--navy);}
+  .sharebtn:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;}
+  .sharerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;}
+  .sharerow span.t{font-size:13.5px;color:var(--muted);}
+  .pkg .sharebtn{margin-top:10px;width:100%;}
+  .dlshare{display:flex;justify-content:flex-end;margin-top:16px;}
+  .acewrap{position:relative;display:flex;}
+  .acewrap .acecard{flex:1;padding-bottom:64px;}
+  .acewrap .acecard:hover{transform:none;}
+  .acewrap .sharebtn{position:absolute;right:16px;bottom:16px;z-index:2;}
+  .shareend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--c,var(--green));border-radius:16px;padding:18px 20px;}
+  .shareend p{margin:0;font-weight:700;color:var(--navy);font-size:16px;}
+  .acehgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;}
+  .aceheroimg{margin:0;}
+  .aceheroimg img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,18,68,.55);border:5px solid #fff;}
+  @media (max-width:900px){.acehgrid{grid-template-columns:1fr;gap:26px;}}
+  .acescreens{margin:22px 0 0;}
+  .acescreens img{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);}
+  .acescreens figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;text-align:center;}
+  .share-toast{position:fixed;left:50%;bottom:24px;z-index:200;transform:translate(-50%,16px);background:var(--navy-deep);color:#fff;font:600 14.5px 'Work Sans',sans-serif;text-align:center;padding:12px 20px;border-radius:999px;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);max-width:min(92vw,520px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;}
+  .share-toast.show{opacity:1;transform:translate(-50%,0);}
+  .hl{animation:hlpulse 2.2s ease;}
+  @keyframes hlpulse{0%,100%{box-shadow:0 0 0 0 rgba(108,203,42,0)}20%,60%{box-shadow:0 0 0 5px rgba(108,203,42,.75)}}
+
+  /* ---------- blog (29 Nov 2026) ---------- */
+  .bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:1020px){.bgrid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:620px){.bgrid{grid-template-columns:1fr;}}
+  .bwrap{position:relative;display:flex;}
+  .bcard{flex:1;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .2s;}
+  .bcard:hover{box-shadow:var(--shadow);}
+  .bcard .bimg{display:block;aspect-ratio:16/9;background:var(--paper);}
+  .bcard .bimg img{width:100%;height:100%;object-fit:cover;display:block;}
+  .bcard .btxt{display:flex;flex-direction:column;flex:1;padding:18px 20px 66px;}
+  .bcard .btag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--green-deep);margin-bottom:8px;}
+  .bcard b{font-family:'Fraunces',serif;font-size:19px;line-height:1.25;color:var(--navy);margin-bottom:8px;}
+  .bcard .bdesc{font-size:14.5px;color:var(--muted);flex:1;}
+  .bcard .bmore{font-weight:600;color:var(--blue-deep);font-size:14.5px;position:absolute;left:20px;bottom:24px;}
+  .bwrap .sharebtn{position:absolute;right:16px;bottom:16px;z-index:2;}
+  .blogstrip{padding:70px 0;}
+  .blogstrip .bhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:24px;}
+  .blogstrip .bhead a{font-weight:600;color:var(--blue-deep);}
+  .bpage{padding:48px 0 70px;}
+  .bpage .crumb{font-size:14px;color:var(--muted);margin-bottom:16px;}
+  .bpage .crumb a{color:var(--blue-deep);}
+  .bpage h1{font-size:clamp(30px,4vw,46px);line-height:1.12;font-weight:600;margin-bottom:12px;}
+  .narrow{max-width:780px;margin:0 auto;}
+  .pmetarow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin:6px 0 22px;}
+  .pmetarow p{margin:0;color:var(--muted);font-size:14.5px;}
+  .pcover{margin:0 0 26px;}
+  .pcover img{width:100%;height:auto;display:block;border-radius:18px;}
+  .prose{font-size:17px;line-height:1.7;color:var(--ink);}
+  .prose h2{font-size:26px;margin:34px 0 12px;}
+  .prose p{margin:0 0 16px;}
+  .prose ul,.prose ol{margin:0 0 18px;padding-left:22px;}
+  .prose li{margin:0 0 10px;}
+  .prose b{color:var(--navy);}
+  .tipbox{background:#EEF8E6;border-left:5px solid var(--green);border-radius:12px;padding:16px 18px;margin:22px 0;font-size:16px;}
+  .pcta{background:linear-gradient(165deg,var(--navy),var(--navy-deep));color:#E4EAF8;border-radius:20px;padding:28px;margin:30px 0 0;}
+  .pcta h2{color:#fff;font-size:24px;margin:0 0 10px;}
+  .pcta p{margin:0 0 18px;}
+  .pcta .row{display:flex;flex-wrap:wrap;gap:12px;}
+  .pcta .btn{padding:13px 20px;font-size:15px;}
+  .pcta .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+  .related{margin-top:46px;}
+  .related h2{font-size:26px;margin-bottom:18px;}
+  .blist .sub{color:var(--muted);max-width:680px;font-size:17px;margin:0 0 28px;}
 </style>
 </head>
 <body style="--c:#15803D;--cl:#DCFCE7">
@@ -297,6 +371,7 @@
       <a href="index.html#packages">Packages</a>
       <a href="index.html#ace">ACE Exam Practice</a>
       <a href="index.html#ace" class="mnav">ACE apps</a>
+      <a href="blog/">Blog</a>
       <a href="index.html#faq">FAQ</a>
       <a href="index.html#download" class="navcta">Download</a>
     </div>
@@ -306,11 +381,16 @@
 <section class="acehero">
   <div class="wrap">
     <div class="crumb"><a href="index.html">DapDek CBT</a> › <a href="index.html#ace">DAPDEK ACE</a> › Junior WAEC</div>
+    <div class="acehgrid"><div>
     <div class="acehead"><img src="ace-img/junior-waec.webp" alt="DAPDEK ACE Junior WAEC logo" width="84" height="84"><div><div class="who">JSS3 &amp; BECE candidates</div><b style="font-family:'Fraunces',serif;font-size:22px;color:var(--navy)">DAPDEK ACE Junior WAEC</b></div></div>
     <h1>Twelve subjects at once is a lot for a JSS3 student.</h1>
     <p class="lead">Most practice books give the answer and nothing else, so a child who gets it wrong is still stuck. DAPDEK ACE Junior WAEC explains every one of its 5,000 questions across 12 BECE subjects, on a phone or a computer.</p>
     <div class="dlrow" style="max-width:640px"><a class="btn dlbtn" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-ACE-Junior-WAEC-Setup-1.0.1.exe" data-file="DAPDEK-ACE-Junior-WAEC-Setup-1.0.1.exe" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Windows <small>116 MB</small></span></a><a class="btn dlbtn andr" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-ACE-Junior-WAEC-1.0.1.apk" data-file="DAPDEK-ACE-Junior-WAEC-1.0.1.apk" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Android <small>3.7 MB</small></span></a></div>
     <div class="fine">Free: 20 questions in every subject. Version 1.0.1 · 2027 edition · Windows 10/11 and Android.</div>
+    <div class="sharerow"><button class="sharebtn " type="button" data-share-title="DAPDEK ACE Junior WAEC" data-share-text="practise for Junior WAEC (BECE) with 5,000 original questions, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-junior-waec.html" aria-label="Share DAPDEK ACE Junior WAEC"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share this page</span></button><span class="t">Know a student preparing for Junior WAEC? Send it to them.</span></div>
+    </div>
+    <figure class="aceheroimg"><img src="img/ace-junior-waec-hero.webp" alt="Two JSS3 students practising Junior WAEC questions on a laptop" width="900" height="675"></figure>
+    </div>
     <div class="facts"><div class="fact"><b>5,000</b><span>original questions</span></div><div class="fact"><b>12</b><span>BECE subjects</span></div><div class="fact"><b>50 in 45 min</b><span>objective paper</span></div><div class="fact"><b>20 free</b><span>per subject</span></div></div>
   </div>
 </section>
@@ -351,16 +431,18 @@
         </ul>
         <p class="note">Pay inside the app by card, bank transfer or USSD (Paystack) and it unlocks by itself. School packs: chat us on WhatsApp +234 806 227 3394.</p>
       </div>
+      <figure class="acescreens"><img src="img/ace-junior-waec-screens.webp" alt="DAPDEK ACE Junior WAEC: the timed exam screen on a computer and an explained answer on a phone" width="900" height="645" loading="lazy"><figcaption>The real app: the timed exam screen on a computer, and an explained answer on a phone.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="white" id="install">
+<section class="white" id="install" data-hl>
   <div class="wrap dlwrap">
     <div class="reveal">
       <div class="kicker">Download</div>
       <h3 style="font-size:clamp(26px,3vw,36px);margin-bottom:14px">Install in two minutes</h3>
       <div class="dlrow"><a class="btn dlbtn" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-ACE-Junior-WAEC-Setup-1.0.1.exe" data-file="DAPDEK-ACE-Junior-WAEC-Setup-1.0.1.exe" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Windows <small>116 MB</small></span></a><a class="btn dlbtn andr" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-ACE-Junior-WAEC-1.0.1.apk" data-file="DAPDEK-ACE-Junior-WAEC-1.0.1.apk" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Android <small>3.7 MB</small></span></a></div>
+      <div class="dlshare" style="justify-content:flex-start;margin-top:4px"><button class="sharebtn sm" type="button" data-share-title="DAPDEK ACE Junior WAEC download" data-share-text="practise for Junior WAEC (BECE) with 5,000 original questions, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-junior-waec.html#install" aria-label="Share DAPDEK ACE Junior WAEC download"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share download link</span></button></div>
       <ol class="steps" style="margin-top:14px">
         <li><b>Windows:</b> open the Setup. If you see <b>"Windows protected your PC"</b>, tap <b>More info</b>, then <b>Run anyway</b>.</li>
         <li><b>Android:</b> tap the downloaded file. If asked, allow <b>Install from this source</b>, then tap Install.</li>
@@ -428,10 +510,18 @@
   </div>
 </section>
 
+
+<section class="blogstrip white">
+  <div class="wrap">
+    <div class="bhead"><div class="sechead" style="margin:0"><div class="kicker">Blog</div><h2 style="font-size:30px">Study tips from our blog</h2></div><a href="blog/">All articles →</a></div>
+    <div class="bgrid"><div class="bwrap"><a class="bcard" href="blog/junior-waec-study-plan-for-jss3/"><span class="bimg"><img src="img/ace-junior-waec-wide.webp" alt="Two JSS3 students practising Junior WAEC questions on a laptop" width="1000" height="562" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">DAPDEK ACE Junior WAEC</span><b>Junior WAEC Without the Panic: A Calm Study Plan for JSS3</b><span class="bdesc">Twelve subjects can feel like too much for a 14-year-old. A week-by-week way to make Junior WAEC manageable.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Junior WAEC Without the Panic: A Calm Study Plan for JSS3" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/junior-waec-study-plan-for-jss3/" aria-label="Share Junior WAEC Without the Panic: A Calm Study Plan for JSS3"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div><div class="bwrap"><a class="bcard" href="blog/how-to-use-practice-questions-properly/"><span class="bimg"><img src="img/blog-cbt-people.webp" alt="A student smiling at an exam computer, with the DapDek CBT screen beside her" width="811" height="456" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">DAPDEK ACE</span><b>Practice Questions Only Help If You Use Them This Way</b><span class="bdesc">Doing hundreds of questions feels productive, but many students learn very little from it. Five habits that turn practice into marks.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Practice Questions Only Help If You Use Them This Way" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/how-to-use-practice-questions-properly/" aria-label="Share Practice Questions Only Help If You Use Them This Way"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div><div class="bwrap"><a class="bcard" href="blog/practise-for-the-jamb-computer-screen/"><span class="bimg"><img src="img/ace-jamb-wide.webp" alt="A student practising a JAMB-style computer test on a laptop at home" width="1000" height="562" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">DAPDEK ACE JAMB</span><b>Don’t Meet the JAMB Computer Screen for the First Time on Exam Day</b><span class="bdesc">Many candidates know their subjects but lose marks to a strange screen and a running clock. How to rehearse the whole UTME at home.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Don’t Meet the JAMB Computer Screen for the First Time on Exam Day" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/practise-for-the-jamb-computer-screen/" aria-label="Share Don’t Meet the JAMB Computer Screen for the First Time on Exam Day"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div></div>
+  </div>
+</section>
 <section>
   <div class="wrap">
     <div class="sechead reveal" style="margin-bottom:22px"><div class="kicker">More DAPDEK ACE apps</div><h2 style="font-size:28px">Preparing for another exam?</h2></div>
     <div class="sibs reveal"><a href="ace-jamb.html"><img src="ace-img/jamb.webp" alt="">DAPDEK ACE JAMB</a><a href="ace-waec.html"><img src="ace-img/waec.webp" alt="">DAPDEK ACE WAEC</a><a href="ace-common-entrance.html"><img src="ace-img/common-entrance.webp" alt="">DAPDEK ACE Common Entrance</a><a href="index.html">DapDek CBT for schools</a></div>
+    <div class="shareend reveal" style="margin-top:28px"><p>Know a student preparing for Junior WAEC? Send this to them.</p><button class="sharebtn " type="button" data-share-title="DAPDEK ACE Junior WAEC" data-share-text="practise for Junior WAEC (BECE) with 5,000 original questions, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-junior-waec.html" aria-label="Share DAPDEK ACE Junior WAEC"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share this page</span></button></div>
   </div>
 </section>
 
@@ -462,6 +552,7 @@ document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('clic
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:0.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 </script>
+<script>(function(){var toast=document.createElement('div');toast.className='share-toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');document.body.appendChild(toast);var tm;function show(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('show')},3200)}function copy(text,url){var payload=text+'\n'+url;function done(){show('Link copied \u2014 paste it in WhatsApp, Facebook or anywhere')}function fb(){var ta=document.createElement('textarea');ta.value=payload;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);ok?done():show('Copy this link to share: '+url)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(payload).then(done,fb)}else fb()}document.querySelectorAll('.sharebtn[data-share-url]').forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();var url=b.getAttribute('data-share-url');var t=b.getAttribute('data-share-title')||'DapDek CBT';var x=b.getAttribute('data-share-text')||'';var text=t+(x?': '+x:'')+' \u2014 by DAPDEK Global Ventures';if(navigator.share){navigator.share({title:t,text:text,url:url}).catch(function(err){if(err&&err.name==='AbortError')return;copy(text,url)})}else copy(text,url)})});function focus(){var h=(location.hash||'').slice(1);if(!h)return;var el=document.getElementById(h);if(!el||!el.hasAttribute('data-hl'))return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('hl');setTimeout(function(){el.classList.remove('hl')},2400)},400)}addEventListener('hashchange',focus);if(document.readyState==='complete')focus();else addEventListener('load',focus)})();</script>
 
 </body>
 </html>

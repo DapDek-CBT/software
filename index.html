@@ -285,6 +285,80 @@
   .sibs{display:flex;gap:12px;flex-wrap:wrap;}
   .sibs a{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:600;color:var(--navy);font-size:14.5px;}
   .sibs img{width:32px;height:32px;border-radius:8px;}
+
+  /* ---------- share buttons (29 Nov 2026) ---------- */
+  .sharebtn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:600 14.5px 'Work Sans',sans-serif;cursor:pointer;transition:background .15s,color .15s;}
+  .sharebtn:hover{background:var(--navy);color:#fff;}
+  .sharebtn.sm{min-height:36px;padding:6px 12px;font-size:13.5px;}
+  .sharebtn.sm svg{width:15px;height:15px;}
+  .sharebtn.onDark{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;}
+  .sharebtn.onDark:hover{background:#fff;color:var(--navy);}
+  .sharebtn:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;}
+  .sharerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;}
+  .sharerow span.t{font-size:13.5px;color:var(--muted);}
+  .pkg .sharebtn{margin-top:10px;width:100%;}
+  .dlshare{display:flex;justify-content:flex-end;margin-top:16px;}
+  .acewrap{position:relative;display:flex;}
+  .acewrap .acecard{flex:1;padding-bottom:64px;}
+  .acewrap .acecard:hover{transform:none;}
+  .acewrap .sharebtn{position:absolute;right:16px;bottom:16px;z-index:2;}
+  .shareend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--c,var(--green));border-radius:16px;padding:18px 20px;}
+  .shareend p{margin:0;font-weight:700;color:var(--navy);font-size:16px;}
+  .acehgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;}
+  .aceheroimg{margin:0;}
+  .aceheroimg img{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 30px 60px -30px rgba(0,18,68,.55);border:5px solid #fff;}
+  @media (max-width:900px){.acehgrid{grid-template-columns:1fr;gap:26px;}}
+  .acescreens{margin:22px 0 0;}
+  .acescreens img{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);}
+  .acescreens figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;text-align:center;}
+  .share-toast{position:fixed;left:50%;bottom:24px;z-index:200;transform:translate(-50%,16px);background:var(--navy-deep);color:#fff;font:600 14.5px 'Work Sans',sans-serif;text-align:center;padding:12px 20px;border-radius:999px;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);max-width:min(92vw,520px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;}
+  .share-toast.show{opacity:1;transform:translate(-50%,0);}
+  .hl{animation:hlpulse 2.2s ease;}
+  @keyframes hlpulse{0%,100%{box-shadow:0 0 0 0 rgba(108,203,42,0)}20%,60%{box-shadow:0 0 0 5px rgba(108,203,42,.75)}}
+
+  /* ---------- blog (29 Nov 2026) ---------- */
+  .bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:1020px){.bgrid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:620px){.bgrid{grid-template-columns:1fr;}}
+  .bwrap{position:relative;display:flex;}
+  .bcard{flex:1;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);transition:box-shadow .2s;}
+  .bcard:hover{box-shadow:var(--shadow);}
+  .bcard .bimg{display:block;aspect-ratio:16/9;background:var(--paper);}
+  .bcard .bimg img{width:100%;height:100%;object-fit:cover;display:block;}
+  .bcard .btxt{display:flex;flex-direction:column;flex:1;padding:18px 20px 66px;}
+  .bcard .btag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--green-deep);margin-bottom:8px;}
+  .bcard b{font-family:'Fraunces',serif;font-size:19px;line-height:1.25;color:var(--navy);margin-bottom:8px;}
+  .bcard .bdesc{font-size:14.5px;color:var(--muted);flex:1;}
+  .bcard .bmore{font-weight:600;color:var(--blue-deep);font-size:14.5px;position:absolute;left:20px;bottom:24px;}
+  .bwrap .sharebtn{position:absolute;right:16px;bottom:16px;z-index:2;}
+  .blogstrip{padding:70px 0;}
+  .blogstrip .bhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:24px;}
+  .blogstrip .bhead a{font-weight:600;color:var(--blue-deep);}
+  .bpage{padding:48px 0 70px;}
+  .bpage .crumb{font-size:14px;color:var(--muted);margin-bottom:16px;}
+  .bpage .crumb a{color:var(--blue-deep);}
+  .bpage h1{font-size:clamp(30px,4vw,46px);line-height:1.12;font-weight:600;margin-bottom:12px;}
+  .narrow{max-width:780px;margin:0 auto;}
+  .pmetarow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;margin:6px 0 22px;}
+  .pmetarow p{margin:0;color:var(--muted);font-size:14.5px;}
+  .pcover{margin:0 0 26px;}
+  .pcover img{width:100%;height:auto;display:block;border-radius:18px;}
+  .prose{font-size:17px;line-height:1.7;color:var(--ink);}
+  .prose h2{font-size:26px;margin:34px 0 12px;}
+  .prose p{margin:0 0 16px;}
+  .prose ul,.prose ol{margin:0 0 18px;padding-left:22px;}
+  .prose li{margin:0 0 10px;}
+  .prose b{color:var(--navy);}
+  .tipbox{background:#EEF8E6;border-left:5px solid var(--green);border-radius:12px;padding:16px 18px;margin:22px 0;font-size:16px;}
+  .pcta{background:linear-gradient(165deg,var(--navy),var(--navy-deep));color:#E4EAF8;border-radius:20px;padding:28px;margin:30px 0 0;}
+  .pcta h2{color:#fff;font-size:24px;margin:0 0 10px;}
+  .pcta p{margin:0 0 18px;}
+  .pcta .row{display:flex;flex-wrap:wrap;gap:12px;}
+  .pcta .btn{padding:13px 20px;font-size:15px;}
+  .pcta .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+  .related{margin-top:46px;}
+  .related h2{font-size:26px;margin-bottom:18px;}
+  .blist .sub{color:var(--muted);max-width:680px;font-size:17px;margin:0 0 28px;}
 </style>
 </head>
 <body>
@@ -298,6 +372,7 @@
       <a href="#packages">Packages</a>
       <a href="#ace">ACE Exam Practice</a>
       <a href="#ace" class="mnav">ACE apps</a>
+      <a href="blog/">Blog</a>
       <a href="#faq">FAQ</a>
       <a href="#download" class="navcta">Download</a>
     </div>
@@ -315,6 +390,7 @@
         <a href="#schools" class="btn btn-outline">See how it works</a>
       </div>
       <div class="fine">Free 7-day trial key on WhatsApp, full access to every feature. Or buy inside the app and it activates by itself.</div>
+      <div class="sharerow"><button class="sharebtn " type="button" data-share-title="DapDek CBT" data-share-text="computer exams for schools that keep going through power cuts and mark themselves. Free 7-day trial" data-share-url="https://dapdek-cbt.github.io/software/" aria-label="Share DapDek CBT"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share this page</span></button><span class="t">Know a school owner or principal? Send it to them.</span></div>
     </div>
     <div class="hero-visual reveal">
       <div class="hero-photo"><img src="students-lab.jpg" alt="Students writing a computer-based test in a school ICT lab"></div>
@@ -517,7 +593,7 @@
       <h2>Pick the package that fits your school</h2>
       <p>Every package runs on your school's own network. Choose by how many computers need to be connected at once — and move up whenever your school grows.</p>
     </div>
-    <div class="pkg-grid">
+    <div class="pkg-grid" id="package-cards">
       <div class="pkg reveal">
         
         <div class="pkg-tier">Entry-level</div>
@@ -525,7 +601,7 @@
         <div class="pkg-sys">Up to 10 systems at once</div>
         <div class="pkg-price"><b>₦100,000</b> a year<br>or ₦450,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Computer-Based Testing (CBT)</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic student records</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic class management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Examination administration</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Automatic marking of objective questions</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic examination results</span></li></ul>
-        <a class="demo" href="#download" data-interest="Micro package">Download &amp; try free</a>
+        <a class="demo" href="#download" data-interest="Micro package">Download &amp; try free</a><button class="sharebtn sm" type="button" data-share-title="DapDek CBT Micro package" data-share-text="up to 10 computers at once, ₦100,000 a year or ₦450,000 Lifetime. Free 7-day trial" data-share-url="https://dapdek-cbt.github.io/software/#packages" aria-label="Share DapDek CBT Micro package"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
       </div>
       <div class="pkg reveal">
         
@@ -534,7 +610,7 @@
         <div class="pkg-sys">Up to 30 systems at once</div>
         <div class="pkg-price"><b>₦180,000</b> a year<br>or ₦800,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Everything in Micro</b></span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Real Continuous Assessment</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Theory questions and answers</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reusable question bank</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Downloadable result slips</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly class timetable</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Daily attendance management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School fees management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Receipt generation</span></li></ul>
-        <a class="demo" href="#download" data-interest="Affordable package">Download &amp; try free</a>
+        <a class="demo" href="#download" data-interest="Affordable package">Download &amp; try free</a><button class="sharebtn sm" type="button" data-share-title="DapDek CBT Affordable package" data-share-text="up to 30 computers at once, ₦180,000 a year or ₦800,000 Lifetime. Free 7-day trial" data-share-url="https://dapdek-cbt.github.io/software/#packages" aria-label="Share DapDek CBT Affordable package"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
       </div>
       <div class="pkg featured reveal">
         <div class="pkg-flag">Most complete</div>
@@ -543,7 +619,7 @@
         <div class="pkg-sys">Up to 100 systems at once</div>
         <div class="pkg-price"><b>₦350,000</b> a year<br>or ₦1,500,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Everything in Affordable</b></span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Full school management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Parent portal</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Digital ID cards with QR codes</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>QR-based attendance</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School broadsheets</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School results dashboard</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Homework management</span></li></ul>
-        <a class="demo" href="#download" data-interest="Standard package">Download &amp; try free</a>
+        <a class="demo" href="#download" data-interest="Standard package">Download &amp; try free</a><button class="sharebtn sm onDark" type="button" data-share-title="DapDek CBT Standard package" data-share-text="up to 100 computers at once, ₦350,000 a year or ₦1,500,000 Lifetime. Free 7-day trial" data-share-url="https://dapdek-cbt.github.io/software/#packages" aria-label="Share DapDek CBT Standard package"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
       </div>
     </div>
     <p class="pkg-note reveal">Pay inside the app (Admin › Licence &amp; package) by card, bank transfer or USSD through Paystack, and it activates by itself. Not sure which one fits? <a href="https://wa.me/2348062273394" target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
@@ -558,7 +634,7 @@
       <p>One Setup file for every computer in your school. It takes about five minutes on the office computer.</p>
     </div>
     <div class="dlwrap">
-      <div class="dlcard reveal">
+      <div class="dlcard reveal" id="cbt-download" data-hl>
         <h3>DapDek CBT <span style="font-family:'Work Sans',sans-serif;font-size:15px;color:var(--muted)">version 11.3</span></h3>
         <p style="color:var(--muted);margin:0">For schools and exam centres. Windows 10 or 11.</p>
         <div class="dlrow"><a class="btn dlbtn" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-CBT-Setup-11.3.exe" data-file="DAPDEK-CBT-Setup-11.3.exe" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Windows <small>81 MB</small></span></a></div>
@@ -568,6 +644,7 @@
           <li><b>Price:</b> Micro ₦100,000/year · Affordable ₦180,000/year · Standard ₦350,000/year (Lifetime options in the app).</li>
           <li><b>Already using DapDek CBT?</b> Install over your old version. Your school, students, results and licence stay.</li>
         </ul>
+        <div class="dlshare"><button class="sharebtn sm" type="button" data-share-title="DapDek CBT 11.3 for Windows" data-share-text="free download for schools, 7-day free trial" data-share-url="https://dapdek-cbt.github.io/software/#cbt-download" aria-label="Share DapDek CBT 11.3 for Windows"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div>
       </div>
       <div class="reveal">
         <ol class="steps">
@@ -594,35 +671,43 @@
       <p>Four practice apps from the makers of DapDek CBT. 5,000 original questions in each, every answer explained, timed mock exams, and no internet needed after install. Try 20 questions in every subject free.</p>
     </div>
     <div class="acegrid">
-      <a class="acecard reveal" href="ace-jamb.html" style="--c:#6D28D9">
+      <div class="acewrap reveal" id="card-jamb" data-hl><a class="acecard" href="ace-jamb.html" style="--c:#6D28D9">
         <img src="ace-img/jamb.webp" alt="" width="64" height="64" loading="lazy">
         <div class="who">UTME candidates</div>
         <h3>DAPDEK ACE JAMB</h3>
         <p>Full 180-question, 2-hour UTME mocks on a JAMB-style screen, scored out of 400.</p>
         <span class="more">Read more &amp; download →</span>
-      </a>
-      <a class="acecard reveal" href="ace-waec.html" style="--c:#9F1239">
+      </a><button class="sharebtn sm" type="button" data-share-title="DAPDEK ACE JAMB" data-share-text="practise for JAMB UTME with 5,000 original questions and full 180-question mocks, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-jamb.html" aria-label="Share DAPDEK ACE JAMB"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div>
+      <div class="acewrap reveal" id="card-waec" data-hl><a class="acecard" href="ace-waec.html" style="--c:#9F1239">
         <img src="ace-img/waec.webp" alt="" width="64" height="64" loading="lazy">
         <div class="who">SS3 &amp; WASSCE candidates</div>
         <h3>DAPDEK ACE WAEC</h3>
         <p>13 WASSCE subjects, timed 50-question objective papers, weak topics tracked.</p>
         <span class="more">Read more &amp; download →</span>
-      </a>
-      <a class="acecard reveal" href="ace-junior-waec.html" style="--c:#15803D">
+      </a><button class="sharebtn sm" type="button" data-share-title="DAPDEK ACE WAEC" data-share-text="practise for WAEC with 5,000 original objective questions in 13 subjects, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-waec.html" aria-label="Share DAPDEK ACE WAEC"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div>
+      <div class="acewrap reveal" id="card-junior-waec" data-hl><a class="acecard" href="ace-junior-waec.html" style="--c:#15803D">
         <img src="ace-img/junior-waec.webp" alt="" width="64" height="64" loading="lazy">
         <div class="who">JSS3 &amp; BECE candidates</div>
         <h3>DAPDEK ACE Junior WAEC</h3>
         <p>12 BECE subjects for JSS3, timed papers and explanations a child can follow.</p>
         <span class="more">Read more &amp; download →</span>
-      </a>
-      <a class="acecard reveal" href="ace-common-entrance.html" style="--c:#1D4ED8">
+      </a><button class="sharebtn sm" type="button" data-share-title="DAPDEK ACE Junior WAEC" data-share-text="practise for Junior WAEC (BECE) with 5,000 original questions, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-junior-waec.html" aria-label="Share DAPDEK ACE Junior WAEC"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div>
+      <div class="acewrap reveal" id="card-common-entrance" data-hl><a class="acecard" href="ace-common-entrance.html" style="--c:#1D4ED8">
         <img src="ace-img/common-entrance.webp" alt="" width="64" height="64" loading="lazy">
         <div class="who">Primary 5 &amp; 6 pupils</div>
         <h3>DAPDEK ACE Common Entrance</h3>
         <p>A child-friendly screen with big text and coloured A to D buttons, 40-question practice papers.</p>
         <span class="more">Read more &amp; download →</span>
-      </a>
+      </a><button class="sharebtn sm" type="button" data-share-title="DAPDEK ACE Common Entrance" data-share-text="practise for Common Entrance with 5,000 original questions, every answer explained. Free trial" data-share-url="https://dapdek-cbt.github.io/software/ace-common-entrance.html" aria-label="Share DAPDEK ACE Common Entrance"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div>
     </div>
+  </div>
+</section>
+
+
+<section class="blogstrip white">
+  <div class="wrap">
+    <div class="bhead"><div class="sechead" style="margin:0"><div class="kicker">Blog</div><h2 style="font-size:30px">Guides for schools and students</h2></div><a href="blog/">All articles →</a></div>
+    <div class="bgrid"><div class="bwrap"><a class="bcard" href="blog/power-cuts-during-school-computer-exams/"><span class="bimg"><img src="img/blog-students-lab.webp" alt="Students writing a computer-based test in a school ICT lab" width="1000" height="562" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">For schools</span><b>Power Cuts During School Computer Exams: How to Stop Losing Answers</b><span class="bdesc">The light goes off, the screens go dark and a class of students starts the paper again. Here is how to plan a computer exam that survives it.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Power Cuts During School Computer Exams: How to Stop Losing Answers" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/power-cuts-during-school-computer-exams/" aria-label="Share Power Cuts During School Computer Exams: How to Stop Losing Answers"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div><div class="bwrap"><a class="bcard" href="blog/end-weekend-marking-and-late-report-cards/"><span class="bimg"><img src="img/blog-teacher-woman.webp" alt="Teacher reviewing results on a laptop in the ICT lab" width="1000" height="562" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">For schools</span><b>Weekend Marking and Late Report Cards: What Changes When Tests Mark Themselves</b><span class="bdesc">Teachers carry scripts home every weekend and report cards still come out late. A look at where the time really goes, and what to hand to the computer.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Weekend Marking and Late Report Cards: What Changes When Tests Mark Themselves" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/end-weekend-marking-and-late-report-cards/" aria-label="Share Weekend Marking and Late Report Cards: What Changes When Tests Mark Themselves"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div><div class="bwrap"><a class="bcard" href="blog/how-to-use-practice-questions-properly/"><span class="bimg"><img src="img/blog-cbt-people.webp" alt="A student smiling at an exam computer, with the DapDek CBT screen beside her" width="811" height="456" loading="lazy" decoding="async"></span><span class="btxt"><span class="btag">DAPDEK ACE</span><b>Practice Questions Only Help If You Use Them This Way</b><span class="bdesc">Doing hundreds of questions feels productive, but many students learn very little from it. Five habits that turn practice into marks.</span><span class="bmore">Read article →</span></span></a><button class="sharebtn sm" type="button" data-share-title="Practice Questions Only Help If You Use Them This Way" data-share-text="" data-share-url="https://dapdek-cbt.github.io/software/blog/how-to-use-practice-questions-properly/" aria-label="Share Practice Questions Only Help If You Use Them This Way"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button></div></div>
   </div>
 </section>
 
@@ -839,6 +924,7 @@ document.getElementById('optinForm').addEventListener('submit', async (e) => {
 });
 </script>
 
+<script>(function(){var toast=document.createElement('div');toast.className='share-toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');document.body.appendChild(toast);var tm;function show(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('show')},3200)}function copy(text,url){var payload=text+'\n'+url;function done(){show('Link copied \u2014 paste it in WhatsApp, Facebook or anywhere')}function fb(){var ta=document.createElement('textarea');ta.value=payload;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);ok?done():show('Copy this link to share: '+url)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(payload).then(done,fb)}else fb()}document.querySelectorAll('.sharebtn[data-share-url]').forEach(function(b){b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();var url=b.getAttribute('data-share-url');var t=b.getAttribute('data-share-title')||'DapDek CBT';var x=b.getAttribute('data-share-text')||'';var text=t+(x?': '+x:'')+' \u2014 by DAPDEK Global Ventures';if(navigator.share){navigator.share({title:t,text:text,url:url}).catch(function(err){if(err&&err.name==='AbortError')return;copy(text,url)})}else copy(text,url)})});function focus(){var h=(location.hash||'').slice(1);if(!h)return;var el=document.getElementById(h);if(!el||!el.hasAttribute('data-hl'))return;setTimeout(function(){el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('hl');setTimeout(function(){el.classList.remove('hl')},2400)},400)}addEventListener('hashchange',focus);if(document.readyState==='complete')focus();else addEventListener('load',focus)})();</script>
 
 </body>
 </html>
