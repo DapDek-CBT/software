@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DapDek CBT — Computer-Based Testing for Schools</title>
-<meta name="description" content="DapDek CBT runs computer-based testing entirely on your school's own network — desktop apps for Admin, Teacher, Student and School Management plus an installable Parent app. Internet needed only once, to activate. Try free for 7 days.">
+<title>DapDek CBT — Computer-Based Testing for Nigerian Schools | Free Download</title>
+<meta name="description" content="DapDek CBT runs exams on your school's own computers with no internet: answers saved through power cuts, objective questions marked at once, report cards with class position. JAMB, WAEC, NECO and Primary exam screens. Download for Windows, 7-day free trial.">
 <link rel="icon" href="dapdek-logo.png">
+<link rel="canonical" href="https://dapdek-cbt.github.io/software/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -215,6 +216,75 @@
   .foot-address address{font-style:normal; color:#DCE3F2; line-height:1.7; padding-left:14px; border-left:3px solid var(--green);}
   .foot-top{align-items:flex-start;}
   .foot-bottom{padding-top:22px; font-size:13px;}
+
+  /* ---------- added 29 Nov 2026: downloads + ACE ---------- */
+  .pvbar{position:relative;z-index:60;background:#FFF4C2;color:#5A4300;text-align:center;font-weight:600;font-size:14px;padding:9px 14px;}
+  .dlbtn{background:var(--green);color:var(--navy-deep);box-shadow:0 14px 26px -12px rgba(108,203,42,.6);}
+  .dlbtn:hover{background:var(--green-bright);}
+  .dlbtn.andr{background:var(--navy);color:#fff;box-shadow:0 14px 26px -12px rgba(0,18,68,.5);}
+  .dlbtn small{font-weight:500;opacity:.8;margin-left:4px;}
+  .dlrow{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px;}
+  .dlrow .btn{flex:1 1 230px;}
+  .dlcard{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);}
+  .dlcard h3{font-size:26px;margin-bottom:6px;}
+  .dlmeta{list-style:none;margin:18px 0 0;padding:0;}
+  .dlmeta li{padding:10px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--ink);}
+  .dlmeta li b{color:var(--navy);}
+  .dlwrap{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start;}
+  @media (max-width:900px){.dlwrap{grid-template-columns:1fr;}}
+  .steps{counter-reset:s;list-style:none;margin:0;padding:0;}
+  .steps li{counter-increment:s;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--line);font-size:15px;}
+  .steps li:first-child{border-top:none;}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:32px;height:32px;border-radius:50%;background:#E8F1FD;color:var(--blue-deep);font-weight:700;display:flex;align-items:center;justify-content:center;}
+  .help{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;}
+  .help h4{margin:0 0 6px;color:var(--navy);font-size:16px;}
+  .help p{color:var(--muted);font-size:14.5px;margin:0 0 14px;}
+  .help p:last-child{margin:0;}
+  .acegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  @media (max-width:1020px){.acegrid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.acegrid{grid-template-columns:1fr;}}
+  .acecard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s;border-top:5px solid var(--c);}
+  .acecard:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .acecard img{width:64px;height:64px;border-radius:14px;margin-bottom:14px;}
+  .acecard h3{font-size:20px;margin-bottom:4px;}
+  .acecard .who{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--c);margin-bottom:10px;}
+  .acecard p{color:var(--muted);font-size:14.5px;flex-grow:1;margin-bottom:16px;}
+  .acecard .more{font-weight:600;color:var(--blue-deep);font-size:14.5px;}
+  .pkg-price{font-size:15px;margin:-6px 0 16px;color:var(--ink);}
+  .pkg-price b{font-family:'Fraunces',serif;font-size:24px;color:var(--navy);}
+  .pkg.featured .pkg-price{color:#E4EAF8;}
+  .pkg.featured .pkg-price b{color:#fff;}
+  .mnav{display:none;}
+  @media (max-width:800px){.mnav{display:inline-flex !important;font-size:14px !important;font-weight:600 !important;color:var(--navy) !important;}}
+  /* ACE product page */
+  .acehero{padding:64px 0 70px;background:radial-gradient(800px 380px at 90% -10%,var(--cl),transparent 65%),var(--paper);}
+  .acehero .crumb{font-size:14px;color:var(--muted);margin-bottom:18px;}
+  .acehero .crumb a{color:var(--blue-deep);}
+  .acehead{display:flex;gap:18px;align-items:center;margin-bottom:18px;}
+  .acehead img{width:84px;height:84px;border-radius:18px;box-shadow:0 14px 26px -14px rgba(0,18,68,.5);}
+  .acehead .who{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--c);}
+  .acehero h1{font-size:clamp(32px,4.4vw,52px);line-height:1.08;font-weight:600;max-width:20ch;}
+  .acehero p.lead{font-size:18px;color:var(--muted);max-width:58ch;margin-top:18px;}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;}
+  @media (max-width:820px){.facts{grid-template-columns:1fr 1fr;}}
+  .fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;}
+  .fact b{display:block;font-family:'Fraunces',serif;font-size:28px;color:var(--c);line-height:1.1;}
+  .fact span{font-size:13.5px;color:var(--muted);}
+  table.subj{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+  table.subj th,table.subj td{padding:11px 16px;text-align:left;border-top:1px solid var(--line);}
+  table.subj th{background:var(--cl);color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:.05em;border-top:none;}
+  table.subj td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--navy);}
+  table.subj tr.tot td{background:var(--paper);font-weight:700;}
+  .pricebox{background:linear-gradient(165deg,var(--navy),var(--navy-deep));color:#E4EAF8;border-radius:20px;padding:28px;}
+  .pricebox h3{color:#fff;font-size:24px;margin-bottom:12px;}
+  .pricebox ul{list-style:none;margin:0;padding:0;}
+  .pricebox li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);font-size:15px;}
+  .pricebox li:first-child{border-top:none;}
+  .pricebox li b{color:#fff;white-space:nowrap;}
+  .pricebox .note{font-size:13.5px;color:#AEB9D6;margin:14px 0 0;}
+  .sibs{display:flex;gap:12px;flex-wrap:wrap;}
+  .sibs a{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:600;color:var(--navy);font-size:14.5px;}
+  .sibs img{width:32px;height:32px;border-radius:8px;}
 </style>
 </head>
 <body>
@@ -224,10 +294,12 @@
     <a href="#top" class="brand"><img src="dapdek-logo.png" alt="DapDek CBT logo"><span>DapDek CBT<small>BY DAPDEK GLOBAL VENTURES</small></span></a>
     <div class="navlinks">
       <a href="#schools">How It Works</a>
-      <a href="#features">Why DapDek</a>
+      <a href="#features">Features</a>
       <a href="#packages">Packages</a>
+      <a href="#ace">ACE Exam Practice</a>
+      <a href="#ace" class="mnav">ACE apps</a>
       <a href="#faq">FAQ</a>
-      <a href="#get-started" class="navcta">Get Started</a>
+      <a href="#download" class="navcta">Download</a>
     </div>
   </nav>
 </header>
@@ -235,14 +307,14 @@
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <div class="pill"><i></i> Computer-based testing, built for Nigerian schools</div>
-      <h1>Exams that run on your network, <em>grade themselves</em>, and never keep your school waiting.</h1>
-      <p class="lead">DapDek CBT brings proper computer-based testing to your school's own network — internet needed only once, to activate. One system, with desktop apps for Admin, Teacher, Student and School Management, plus an installable Parent app.</p>
+      <div class="pill"><i></i> Computer-based testing for Nigerian schools · Version 11.3</div>
+      <h1>Light goes off mid-exam. Scripts pile up. <em>Report cards wait.</em></h1>
+      <p class="lead">DapDek CBT ends all three. Exams run on your school's own computers with no internet, every answer is saved as the student goes, objective questions mark themselves the moment the paper is submitted, and report cards come out with class position already worked out.</p>
       <div class="cta-row">
-        <a href="#get-started" class="btn btn-primary">Start your 7-day free trial</a>
+        <a href="#download" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download free for Windows</a>
         <a href="#schools" class="btn btn-outline">See how it works</a>
       </div>
-      <div class="fine">No card required for the trial. Full access to every feature for 7 days.</div>
+      <div class="fine">Free 7-day trial key on WhatsApp, full access to every feature. Or buy inside the app and it activates by itself.</div>
     </div>
     <div class="hero-visual reveal">
       <div class="hero-photo"><img src="students-lab.jpg" alt="Students writing a computer-based test in a school ICT lab"></div>
@@ -274,7 +346,7 @@
     <div class="sechead center reveal">
       <div class="kicker">How it works</div>
       <h2>One system, every role in your school</h2>
-      <p>DapDek CBT is a complete computer-based testing system that runs entirely on your school's own network. Set it up once on the office computer, and every classroom connects to it — exam day or not.</p>
+      <p>One Setup file installs everything. On the office computer choose "Office / server computer"; on teachers' and students' computers choose their type, and each gets only its own app and shortcut. Every computer then connects to the office computer over your school's network, with no internet.</p>
     </div>
 
     <div class="rolegrid">
@@ -301,7 +373,7 @@
         <div class="body">
           <div class="role-eyebrow">Exam-room computers</div>
           <h3>Student</h3>
-          <p>A clean, distraction-free exam screen — timed, objective questions graded instantly, nothing else visible on the login.</p>
+          <p>The exam screen your teacher picked (Standard, JAMB, WAEC, NECO or Primary), with a question map, flag-and-review, an optional calculator and answers saved after every click. Phones on the school Wi-Fi work too.</p>
           <a class="demo" href="#get-started" data-interest="Student">Request demo</a>
         </div>
       </div>
@@ -369,40 +441,70 @@
 <section id="features">
   <div class="wrap">
     <div class="sechead center reveal">
-      <div class="kicker">Why DapDek</div>
-      <h2>Built for how Nigerian classrooms really work</h2>
-      <p>Everything here was built around one question: what actually works for a Nigerian classroom — not what works on a reliable connection in a different country.</p>
+      <div class="kicker">Features · version 11.3</div>
+      <h2>Built for what really goes wrong on exam day</h2>
+      <p>Power cuts, copying, late marking, lost scripts and report cards that take weeks. Each feature below fixes one of them. Some depend on your package; see Packages below.</p>
     </div>
     <div class="features-grid">
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M10 2v16M2 10h16" stroke="#013AA7" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h4>Built for patchy connectivity</h4>
-        <p>Internet is needed once, to activate. After that, every app runs offline. No exam ever depends on the internet.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Power cut? Nothing is lost</h4>
+        <p>Every answer saves as the student clicks. After a power cut the exam carries on from the same question, and the invigilator can pause the whole room, or one student, so no one loses time.</p>
       </div>
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="10" rx="1.5" stroke="#013AA7" stroke-width="1.8"/><path d="M7 17h6" stroke="#013AA7" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h4>Opens like a real program</h4>
-        <p>No browser tabs or addresses to remember — every app installs with its own icon and opens on its own.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>The exam screen your students will really meet</h4>
+        <p>The teacher picks the screen per exam: Standard, JAMB-style, WAEC-style, NECO-style (A to E) or Primary (big buttons, large text). &quot;Preview as student&quot; shows exactly what they will see.</p>
       </div>
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h4>Instant, honest grading</h4>
-        <p>Objective questions are marked the moment they're submitted. Theory answers get suggested scores that the teacher reviews and confirms — never an unchecked score.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Neighbours can&#x27;t copy letters</h4>
+        <p>Each student gets the options in a different order, and question order can be mixed too. Marking, results and analysis stay correct.</p>
       </div>
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="7" r="3" stroke="#013AA7" stroke-width="1.8"/><path d="M4 17c0-3 2.7-5 6-5s6 2 6 5" stroke="#013AA7" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h4>One login per role</h4>
-        <p>Admins, teachers, students and parents each see only what's theirs — nothing to mix up.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Exam PIN and one computer per student</h4>
+        <p>The invigilator reads out a PIN to start. A second computer is refused while a student&#x27;s first one is in use, unless the invigilator allows the move.</p>
       </div>
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.2 5.1L17.5 8l-4 3.5 1.1 5.4L10 14.2 5.4 16.9l1.1-5.4-4-3.5 5.3-.9L10 2z" stroke="#013AA7" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
-        <h4>Nigerian curriculum, properly</h4>
-        <p>A built-in subject picker covering the real JSS and SSS curriculum, so setting up a class's subjects takes minutes, not guesswork.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Watch the whole room live</h4>
+        <p>The Live exam room page shows who has not started, who is writing, who has gone quiet and who has finished, with time left. Add time, give extra time (1.25x, 1.5x, 2x) or submit for a student.</p>
       </div>
       <div class="feature reveal">
-        <div class="ficon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none"><path d="M3 10a7 7 0 1114 0 7 7 0 01-14 0z" stroke="#013AA7" stroke-width="1.8"/><path d="M10 6v4l3 2" stroke="#013AA7" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <h4>Try before you pay</h4>
-        <p>Your 7-day trial key gives full access to every feature — nothing held back to force an early upgrade.</p>
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Questions straight from Word or Excel</h4>
+        <p>Upload a Word file, diagrams included, or fill the Excel/CSV template. Every row is previewed and bad rows are explained in plain words before anything is added. Maths shows properly with no internet.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>More than plain A to D</h4>
+        <p>More-than-one-answer, matching with part marks, reading passages, option E and optional negative marking (a score never goes below zero). Theory answers are marked by the teacher.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>No more late-night marking</h4>
+        <p>Objective questions are marked the moment the paper is submitted. You choose when students and parents see the score and the corrections, so early finishers can&#x27;t pass answers on.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Report cards that are ready</h4>
+        <p>Class position (ties shared), student photo, affective and psychomotor ratings, teacher&#x27;s and principal&#x27;s comments and next-term date, with your school&#x27;s own colour.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Know which questions failed the class</h4>
+        <p>Per-question analysis: % of students right, Easy/Medium/Hard, whether it separates strong and weak students, and how many picked each option.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>Results reach parents in one tap</h4>
+        <p>A WhatsApp button beside each student opens WhatsApp with the result already typed; you check it and press Send. No SMS fees. Standard schools also get the Parent Portal.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ficon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#013AA7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <h4>If the licence ends, records stay safe</h4>
+        <p>The school can still sign in, view, print, export and download a backup. Enter a new key and everything works again at once, with every record still there. Lifetime schools never see this.</p>
       </div>
     </div>
   </div>
@@ -421,27 +523,106 @@
         <div class="pkg-tier">Entry-level</div>
         <h3>Micro</h3>
         <div class="pkg-sys">Up to 10 systems at once</div>
+        <div class="pkg-price"><b>₦100,000</b> a year<br>or ₦450,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Computer-Based Testing (CBT)</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic student records</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic class management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Examination administration</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Automatic marking of objective questions</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Basic examination results</span></li></ul>
-        <a class="demo" href="#get-started" data-interest="Micro package">Request demo</a>
+        <a class="demo" href="#download" data-interest="Micro package">Download &amp; try free</a>
       </div>
       <div class="pkg reveal">
         
         <div class="pkg-tier">Mid-tier</div>
         <h3>Affordable</h3>
         <div class="pkg-sys">Up to 30 systems at once</div>
+        <div class="pkg-price"><b>₦180,000</b> a year<br>or ₦800,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Everything in Micro</b></span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Real Continuous Assessment</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Theory questions and answers</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Reusable question bank</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Downloadable result slips</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Weekly class timetable</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Daily attendance management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School fees management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Receipt generation</span></li></ul>
-        <a class="demo" href="#get-started" data-interest="Affordable package">Request demo</a>
+        <a class="demo" href="#download" data-interest="Affordable package">Download &amp; try free</a>
       </div>
       <div class="pkg featured reveal">
         <div class="pkg-flag">Most complete</div>
         <div class="pkg-tier">Full solution</div>
         <h3>Standard</h3>
         <div class="pkg-sys">Up to 100 systems at once</div>
+        <div class="pkg-price"><b>₦350,000</b> a year<br>or ₦1,500,000 Lifetime</div>
         <ul class="pkg-list"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Everything in Affordable</b></span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Full school management</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Parent portal</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Digital ID cards with QR codes</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>QR-based attendance</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School broadsheets</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>School results dashboard</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#6CCB2A"/><path d="M5 9.5l2.5 2.5L13 6" stroke="#001244" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Homework management</span></li></ul>
-        <a class="demo" href="#get-started" data-interest="Standard package">Request demo</a>
+        <a class="demo" href="#download" data-interest="Standard package">Download &amp; try free</a>
       </div>
     </div>
-    <p class="pkg-note reveal">Not sure which one fits? Request a demo and we'll recommend the right package for your school.</p>
+    <p class="pkg-note reveal">Pay inside the app (Admin › Licence &amp; package) by card, bank transfer or USSD through Paystack, and it activates by itself. Not sure which one fits? <a href="https://wa.me/2348062273394" target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
+  </div>
+</section>
+
+<section id="download" class="white">
+  <div class="wrap">
+    <div class="sechead center reveal">
+      <div class="kicker">Download</div>
+      <h2>Install DapDek CBT today</h2>
+      <p>One Setup file for every computer in your school. It takes about five minutes on the office computer.</p>
+    </div>
+    <div class="dlwrap">
+      <div class="dlcard reveal">
+        <h3>DapDek CBT <span style="font-family:'Work Sans',sans-serif;font-size:15px;color:var(--muted)">version 11.3</span></h3>
+        <p style="color:var(--muted);margin:0">For schools and exam centres. Windows 10 or 11.</p>
+        <div class="dlrow"><a class="btn dlbtn" href="https://github.com/dapdekglobalventures-beep/dapdeksystems/releases/download/downloads-v1/DAPDEK-CBT-Setup-11.3.exe" data-file="DAPDEK-CBT-Setup-11.3.exe" rel="nofollow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download for Windows <small>81 MB</small></span></a></div>
+        <ul class="dlmeta">
+          <li><b>Free trial:</b> 7 days, every feature, up to 100 computers. <a href="https://wa.me/2348062273394?text=Hello%20DAPDEK,%20please%20send%20a%207-day%20DapDek%20CBT%20trial%20key%20for%20my%20school:%20" target="_blank" rel="noopener">Get your trial key on WhatsApp</a>.</li>
+          <li><b>Buy:</b> inside the app (Admin › Licence &amp; package), by card, bank transfer or USSD through Paystack. It activates by itself, then works fully offline.</li>
+          <li><b>Price:</b> Micro ₦100,000/year · Affordable ₦180,000/year · Standard ₦350,000/year (Lifetime options in the app).</li>
+          <li><b>Already using DapDek CBT?</b> Install over your old version. Your school, students, results and licence stay.</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <ol class="steps">
+          <li>Download the Setup on the office computer and open it.</li>
+          <li>If Windows says <b>"Windows protected your PC"</b>, tap <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>Choose <b>Office / server computer</b> and finish the install.</li>
+          <li>Open DapDek CBT, set up your school and enter your trial key, or buy in the app.</li>
+          <li>Run the same Setup on teachers' and students' computers and choose their type.</li>
+        </ol>
+        <div class="help" style="margin-top:18px">
+          <h4>Need a hand?</h4>
+          <p>Chat us on WhatsApp <a href="https://wa.me/2348062273394" target="_blank" rel="noopener">+234 806 227 3394</a> or email dapdekglobalventures@gmail.com. We'll walk you through it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ace">
+  <div class="wrap">
+    <div class="sechead center reveal">
+      <div class="kicker">DAPDEK ACE · exam practice at home</div>
+      <h2>Your students can practise for the real exam on their own phone or laptop</h2>
+      <p>Four practice apps from the makers of DapDek CBT. 5,000 original questions in each, every answer explained, timed mock exams, and no internet needed after install. Try 20 questions in every subject free.</p>
+    </div>
+    <div class="acegrid">
+      <a class="acecard reveal" href="ace-jamb.html" style="--c:#6D28D9">
+        <img src="ace-img/jamb.webp" alt="" width="64" height="64" loading="lazy">
+        <div class="who">UTME candidates</div>
+        <h3>DAPDEK ACE JAMB</h3>
+        <p>Full 180-question, 2-hour UTME mocks on a JAMB-style screen, scored out of 400.</p>
+        <span class="more">Read more &amp; download →</span>
+      </a>
+      <a class="acecard reveal" href="ace-waec.html" style="--c:#9F1239">
+        <img src="ace-img/waec.webp" alt="" width="64" height="64" loading="lazy">
+        <div class="who">SS3 &amp; WASSCE candidates</div>
+        <h3>DAPDEK ACE WAEC</h3>
+        <p>13 WASSCE subjects, timed 50-question objective papers, weak topics tracked.</p>
+        <span class="more">Read more &amp; download →</span>
+      </a>
+      <a class="acecard reveal" href="ace-junior-waec.html" style="--c:#15803D">
+        <img src="ace-img/junior-waec.webp" alt="" width="64" height="64" loading="lazy">
+        <div class="who">JSS3 &amp; BECE candidates</div>
+        <h3>DAPDEK ACE Junior WAEC</h3>
+        <p>12 BECE subjects for JSS3, timed papers and explanations a child can follow.</p>
+        <span class="more">Read more &amp; download →</span>
+      </a>
+      <a class="acecard reveal" href="ace-common-entrance.html" style="--c:#1D4ED8">
+        <img src="ace-img/common-entrance.webp" alt="" width="64" height="64" loading="lazy">
+        <div class="who">Primary 5 &amp; 6 pupils</div>
+        <h3>DAPDEK ACE Common Entrance</h3>
+        <p>A child-friendly screen with big text and coloured A to D buttons, 40-question practice papers.</p>
+        <span class="more">Read more &amp; download →</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -453,20 +634,24 @@
     </div>
     <div class="faq-list">
       <div class="faq-item">
+        <div class="faq-q">Does it come with past questions? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="faq-a"><p>No. Schools load their own questions from Word or Excel. For students who want ready-made practice at home, see DAPDEK ACE below: 5,000 original questions per app, every answer explained.</p></div>
+      </div>
+      <div class="faq-item">
         <div class="faq-q">Do I need internet to use DapDek CBT? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <div class="faq-a"><p>Only once, to activate. After that, it runs entirely on your school's own network — exams, grading, report cards, everything — with no internet connection needed. Internet is only needed again if you choose to give parents remote access.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How does the 7-day free trial work? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="faq-a"><p>Request a trial on this page and we'll send you a 7-day trial key. Install the apps, enter the key, and you get full access to every feature for 7 days — no card details needed to start.</p></div>
+        <div class="faq-a"><p>Download and install DapDek CBT, then send us your school's name on WhatsApp and we'll send a free 7-day trial key. Enter it and you get every feature, up to 100 computers, for 7 days. No card details needed.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">What happens after the trial ends? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="faq-a"><p>When the 7 days are over, the trial key stops working. To keep using DapDek CBT, choose a package (Micro, Affordable or Standard) and contact us — we'll send you a licence key to activate it. Your school's data stays on your own computer.</p></div>
+        <div class="faq-a"><p>DapDek CBT becomes read-only: you can still sign in, view, print, export and download a backup, but nothing can be changed. Buy a package inside the app (Paystack) or get a key from us, and everything works again at once with every record still there.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How many computers do I need, and how do they connect? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="faq-a"><p>One computer (usually the school office) runs the Admin app. Every Teacher, Student and School Management computer installs its own matching desktop app and connects to that one computer over your school's network. Parents use the installable Parent app.</p></div>
+        <div class="faq-a"><p>One computer (usually the school office, Windows 10 or 11) runs DapDek CBT. Run the same Setup on each teacher's and student's computer and choose its type; each connects to the office computer over your school's network. Phones on the school Wi-Fi can open the exam screen too. Micro covers up to 10 computers at once, Affordable 30 and Standard 100.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Can parents check results from outside the school network? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -474,11 +659,11 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Is our school's data backed up? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="faq-a"><p>Yes — the Admin app automatically keeps a daily local snapshot, with the last 60 days always kept.</p></div>
+        <div class="faq-a"><p>Yes — the Admin app automatically keeps a daily local snapshot, with the last 60 days always kept. Uninstalling the program never deletes your school's records.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">How much does DapDek CBT cost? <svg class="chev" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="faq-a"><p>DapDek CBT comes in three packages — Micro (up to 10 systems), Affordable (up to 30 systems) and Standard (up to 100 systems). Pricing depends on the package and your school's needs. Request a demo or fill in the form below, or reach us by email or WhatsApp, and we'll send you a quote alongside your free trial.</p></div>
+        <div class="faq-a"><p>Micro (up to 10 computers) ₦100,000 a year or ₦450,000 Lifetime. Affordable (up to 30) ₦180,000 a year or ₦800,000 Lifetime. Standard (up to 100) ₦350,000 a year or ₦1,500,000 Lifetime. Pay inside the app and it activates by itself.</p></div>
       </div>
     </div>
   </div>
@@ -490,7 +675,7 @@
       <img class="lead-logo" src="dapdek-logo.png" alt="DapDek CBT logo">
       <div class="sechead" style="margin-bottom:24px;">
         <h2>Get started</h2>
-        <p>Tell us a little about your school and we'll send you everything you need to start your 7-day trial — your 7-day trial key and the right apps to install, plus how to continue once you're ready.</p>
+        <p>Tell us a little about your school and we'll send your free 7-day trial key and help you set up every computer.</p>
       </div>
       <ul class="points lead-points">
         <li>No obligation — the trial needs no payment details</li>
@@ -614,6 +799,7 @@ document.getElementById('optinForm').addEventListener('submit', async (e) => {
   }
 });
 </script>
+
 
 </body>
 </html>

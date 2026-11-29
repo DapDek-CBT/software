@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dapdek-cbt.github.io/software/sitemap.xml
