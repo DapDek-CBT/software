@@ -140,6 +140,10 @@
   .features-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
   @media (max-width:880px){ .features-grid{grid-template-columns:1fr 1fr;} }
   @media (max-width:560px){ .features-grid{grid-template-columns:1fr;} }
+  .feature-photo{grid-column:span 2; margin:0; border-radius:16px; overflow:hidden; border:1px solid var(--line); min-height:260px; position:relative; background:#1b2233;}
+  .feature-photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:40% 45%; display:block;}
+  @media (max-width:880px){ .feature-photo{grid-column:span 1;} }
+  @media (max-width:560px){ .feature-photo{min-height:0; aspect-ratio:16/10;} }
   .feature{background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:26px; transition:transform .2s, box-shadow .2s;}
   .feature:hover{transform:translateY(-4px); box-shadow:var(--shadow);}
   .feature h4{font-size:17px; color:var(--navy); margin:0 0 8px; font-weight:600;}
@@ -611,6 +615,9 @@
         <h4>Parents ask for results after school hours</h4>
         <p>New in 11.5: Use it from home. Parents check their own child&#x27;s results and report card on their phone, and students can do homework practice tests, from anywhere with internet. It is off until the owner switches it on, and the owner chooses who may sign in. Parents need the Parent Portal (Standard package).</p>
       </div>
+      <figure class="feature-photo reveal">
+        <img src="img/feature-parent-from-home.webp" width="1280" height="613" loading="lazy" decoding="async" alt="A Nigerian mother at home in the evening checking her child's results on the DapDek CBT Parent Portal on her phone">
+      </figure>
     </div>
   </div>
 </section>
