@@ -380,6 +380,29 @@
   .imgph{display:flex;align-items:center;justify-content:center;text-align:center;min-height:260px;border:2px dashed var(--c,#0F8DF6);border-radius:18px;background:var(--cl,#F6F8FB);color:var(--navy);font-weight:600;padding:24px;line-height:1.5}
   .imgph small{display:block;font-weight:500;color:var(--muted);margin-top:6px}
   .pcover .imgph{min-height:300px}
+
+  /* ---------- mobile hamburger menu (19 Dec 2026) ---------- */
+  .menubtn{display:none;}
+  .menupanel{display:none;}
+  @media (max-width:900px){
+    .navlinks a:not(.navcta):not(.mnav){display:none;}
+    .menubtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:12px;flex:0 0 auto;background:#fff;border:1.5px solid var(--line,#dbe3f0);border-radius:10px;font-size:22px;line-height:1;color:var(--navy,#0a1f4d);cursor:pointer;}
+    .menubtn:active{background:#eef3fc;}
+    .menupanel{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line,#dbe3f0);box-shadow:0 18px 30px -18px rgba(0,18,68,.35);padding:8px 20px 14px;z-index:60;}
+    .menupanel.open{display:block;}
+    .menupanel a{display:block;padding:13px 4px;font-size:16px;font-weight:600;color:var(--navy,#0a1f4d);text-decoration:none;border-bottom:1px solid #eef1f7;}
+    .menupanel a:last-child{border-bottom:none;}
+    .menupanel a.mp-cta{color:var(--green-deep,#3d8a00);}
+  }
+  @media (max-width:640px){
+    header nav.wrap{padding-left:14px;padding-right:14px;}
+    .brand img{height:44px;width:44px;}
+    .brand{font-size:18px;gap:8px;}
+    .navlinks{gap:12px;}
+    .navlinks a.mnav{display:none !important;}
+    .navcta{padding:9px 14px;}
+    .menubtn{margin-left:10px;}
+  }
 </style>
 <style id="howto-css">
 /* how-to videos: watch-only, play on click only (8 Dec 2026) */
@@ -443,6 +466,7 @@ dialog.howto-dlg::backdrop{background:rgba(10,10,14,.72)}
       <a href="index.html#faq">FAQ</a>
       <a href="index.html#download" class="navcta">Download</a>
     </div>
+      <button type="button" class="menubtn" id="menubtn" aria-label="Open menu" aria-expanded="false" aria-controls="menupanel">&#9776;</button>
   </nav>
 </header>
 <!-- exam-apps-2026-12-16 -->
@@ -569,5 +593,29 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
  addEventListener('hashchange',focus);if(document.readyState==='complete')focus();else addEventListener('load',focus);
 })();
 </script><script id="howto-retry">(function(){document.querySelectorAll("dialog.howto-dlg").forEach(function(d){var v=d.querySelector("video"),nb=d.querySelector(".nb"),bp=d.querySelector(".bigplay"),tm;if(!v)return;function m(t){if(nb)nb.textContent=t}v.addEventListener("error",function(){if(!v.getAttribute("src"))return;clearTimeout(tm);v.removeAttribute("src");v.removeAttribute("controls");try{v.load()}catch(e){}if(bp)bp.hidden=false;m("The video did not load. Check your internet, then press play again.")});v.addEventListener("waiting",function(){clearTimeout(tm);tm=setTimeout(function(){if(v.readyState<3)m("Loading the video, please wait. On slow data it can take a few seconds.")},6000)});v.addEventListener("playing",function(){clearTimeout(tm);m("The video plays here on the page.")});})})();</script>
+<script>
+(function(){
+  var btn=document.getElementById('menubtn'); if(!btn) return;
+  var header=btn.closest('header'); var links=header.querySelectorAll('.navlinks a');
+  var panel=document.createElement('div'); panel.className='menupanel'; panel.id='menupanel';
+  links.forEach(function(a){
+    if(a.classList.contains('mnav')) return;
+    var c=a.cloneNode(true); c.removeAttribute('class');
+    if(a.classList.contains('navcta')) c.className='mp-cta';
+    panel.appendChild(c);
+  });
+  header.appendChild(panel);
+  function close(){panel.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Open menu');}
+  btn.addEventListener('click',function(e){
+    e.stopPropagation();
+    var open=panel.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  panel.addEventListener('click',function(e){ if(e.target.closest('a')) close(); });
+  document.addEventListener('click',function(e){ if(!header.contains(e.target)) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
 </body>
 </html>
