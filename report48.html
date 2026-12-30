@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REPORT48 — DAPDEK CBT report-card calculator & readiness check</title><meta name="description" content="Calculate a report card in seconds — then see a whole class done for you within 48 hours of a complete anonymised sample.">
+<style>:root{--brand:#1d4e89}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f4f6f9;color:#16202b;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:14px}
+header{background:var(--brand);color:#fff;border-radius:16px;padding:22px;margin:0 0 16px}
+.kw{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px;font-weight:800;letter-spacing:.06em;font-size:.85rem;margin-bottom:10px}
+header h1{margin:0 0 8px;font-size:clamp(1.35rem,5.5vw,1.8rem);line-height:1.25}
+header p{margin:0;opacity:.96}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.step{background:#fff;border:1px solid #dde4ec;border-radius:12px;padding:10px 12px;font-size:.9rem}
+.step b{display:block;color:var(--brand)}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #dde4ec;border-radius:16px;padding:18px;margin:0 0 16px;box-shadow:0 2px 10px rgba(20,40,70,.06)}
+h2{margin:0 0 10px;font-size:1.15rem;line-height:1.3}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #b9c4d1;border-radius:10px;font-size:16px;background:#fff;color:#16202b}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#b3261e;outline:2px solid rgba(179,38,30,.25)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button,.btn{display:block;width:100%;text-align:center;background:var(--brand);color:#fff;border:0;border-radius:12px;padding:14px 18px;min-height:52px;font-size:1rem;font-weight:700;cursor:pointer;text-decoration:none;margin-top:16px}
+button:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+.btn-wa{background:#0b6e3f;font-size:1.05rem}
+.result{display:none;background:#eef7ee;border:1px solid #bfe0bf;border-radius:12px;padding:14px;margin-top:14px;white-space:pre-line;overflow-wrap:anywhere}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:12px 0;cursor:pointer}
+.check input{width:24px;height:24px;flex:0 0 24px;margin:1px 0 0;accent-color:var(--brand)}
+.small{font-size:.9rem;color:#4a5a6a}
+.warn{background:#fff7e6;border:1px solid #f0d9a0;border-radius:12px;padding:12px}
+.errors{display:none;background:#fdecea;border:1px solid #f2b8b5;color:#7a1a14;border-radius:12px;padding:12px 14px;margin-top:14px}
+.errors ul{margin:6px 0 0;padding-left:20px}
+ul.get{margin:8px 0;padding-left:20px}
+footer{text-align:center;color:#5a6a7a;font-size:.88rem;padding:8px 0 28px;overflow-wrap:anywhere}
+.topnav{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:6px 2px 14px;font-weight:600}.topnav a{color:var(--brand);text-decoration:none;padding:6px 0}.topnav a:focus-visible{outline:3px solid #f2b705;outline-offset:2px}.footlinks{margin:0 0 6px}.footlinks a{color:var(--brand);font-weight:600}@media(max-width:560px){.wrap{padding:10px}header,.card{padding:16px}button,.btn{padding:14px 10px}}</style><link rel="canonical" href="https://dapdek-cbt.github.io/software/report48.html"><link rel="icon" href="dapdek-logo.png"><meta property="og:type" content="website"><meta property="og:site_name" content="DapDek CBT"><meta property="og:title" content="REPORT48 — DAPDEK CBT report-card calculator &amp; readiness check"><meta property="og:description" content="Calculate a report card in seconds — then see a whole class done for you within 48 hours of a complete anonymised sample."><meta property="og:url" content="https://dapdek-cbt.github.io/software/report48.html"><meta property="og:image" content="https://dapdek-cbt.github.io/software/students-lab.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="msvalidate.01" content="75A9571D2B73D7AA09FFF3D58B8A226F" /><script async src="https://www.googletagmanager.com/gtag/js?id=G-3X9WMH7JWQ"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3X9WMH7JWQ');</script><script>document.addEventListener("contextmenu",function(e){e.preventDefault()});document.addEventListener("copy",function(e){if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()});document.addEventListener("selectstart",function(e){if(!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))e.preventDefault()});</script></head><body><div class="wrap">
+<nav class="topnav" aria-label="DapDek CBT"><a href="./">DapDek CBT home</a><a href="cbt-pricing.html">CBT pricing</a><a href="./#download">Download &amp; free 7-day trial</a></nav><header><span class="kw">REPORT48</span><h1>Report cards taking weeks after exams have ended?</h1><p>Calculate a report card in seconds — then see a whole class done for you within 48 hours of a complete anonymised sample.</p></header>
+<div class="steps">
+<div class="step"><b>Step 1</b>Do the free 2-minute check below.</div>
+<div class="step"><b>Step 2</b>Fill the 5 short details.</div>
+<div class="step"><b>Step 3</b>Tap the WhatsApp button and press send. We reply on WhatsApp with your free file.</div>
+</div>
+
+<section class="card"><h2>Report-card calculator</h2>
+<p>Enter one student's subject scores (each out of 100). Leave blank
+subjects empty.</p>
+<div class="row"><div><label for="s1">English</label><input id="s1" type="number" inputmode="decimal" min="0" max="100"></div><div><label for="s2">Mathematics</label><input id="s2" type="number" inputmode="decimal" min="0" max="100"></div><div><label for="s3">Basic Science / Physics</label><input id="s3" type="number" inputmode="decimal" min="0" max="100"></div><div><label for="s4">Chemistry / Social Studies</label><input id="s4" type="number" inputmode="decimal" min="0" max="100"></div><div><label for="s5">Biology / CRS-IRS</label><input id="s5" type="number" inputmode="decimal" min="0" max="100"></div><div><label for="s6">Other subject</label><input id="s6" type="number" inputmode="decimal" min="0" max="100"></div></div>
+<button type="button" onclick="reportCalc()">Calculate average &amp; grade</button>
+<div class="result" id="reportResult" aria-live="polite"></div>
+<p class="small">Now imagine doing this by hand for every student, every
+term — checking totals, positions and remarks. That is the work DAPDEK CBT
+removes.</p></section>
+
+<section class="card"><h2>CBT readiness check</h2>
+<p>Tick what your school already has today.</p>
+<label class="check"><input type="checkbox" name="cbt" value="2"><span>Working computers or tablets students can use in batches</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="2"><span>Power backup (inverter/generator/UPS) covers a full test session</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="1"><span>Teachers can set objective questions on a computer</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="1"><span>Class lists and subjects are organised and up to date</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="1"><span>The exam timetable allows testing in batches</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="1"><span>Parents already receive results by print or WhatsApp</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="2"><span>One named staff member would own the system</span></label>
+<label class="check"><input type="checkbox" name="cbt" value="2"><span>Management has approved trying one pilot class</span></label>
+<button type="button" onclick="scoreChecks('cbt','cbtResult','REPORT48 CBT readiness',[
+ 'Ready now. A pilot class can be running quickly.',
+ 'Nearly ready. A small pilot plus staff training closes the gap.',
+ 'Start with the basics: one pilot class, a power plan and teacher training before full rollout.'])">See my readiness score</button>
+<div class="result" id="cbtResult" aria-live="polite"></div></section>
+
+<section class="card"><h2>See your own report card, done for you</h2>
+<p>Send an <strong>anonymised sample</strong> (student names replaced with
+Student 1, 2, 3… and sample scores) and we return a finished sample
+report-card set within <strong>48 hours of receiving a complete
+sample</strong>, first 5 schools each week. No real student data is needed
+for the demo.</p>
+<p class="warn">Never send real students' personal records for a demo.
+Sample or anonymised data only.</p></section>
+<section class="card"><h2>What you get free</h2><ul class="get"><li>Instructions for sending a safe anonymised sample (no real student data).</li><li>A finished sample report-card set within 48 hours of a complete sample — first 5 schools each week.</li><li>A plain reading of your readiness score and the cheapest next step.</li></ul></section>
+
+<section class="card" id="get-file"><h2>Get your free REPORT48 sample pack</h2>
+<p>Fill these 5 details first, then tap the WhatsApp button. WhatsApp opens
+with everything already typed — you press send yourself. We then reply on
+WhatsApp with your free REPORT48 sample pack.</p>
+<p class="small">Honest note: this page has no automatic download or email
+system. Nothing is sent until you press send in WhatsApp, and a person
+replies to you there. We reply only about this request — no spam, no mass
+messages.</p>
+<label for="lname">Your name *</label>
+<input id="lname" autocomplete="name" required>
+<label for="lorg">School name *</label>
+<input id="lorg" autocomplete="organization" placeholder="e.g. Excellence Model School" required>
+<div class="row">
+<div><label for="lcity">City *</label>
+<input id="lcity" autocomplete="address-level2" required></div>
+<div><label for="lwhats">Your WhatsApp number *</label>
+<input id="lwhats" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g. 0803 000 0000" required></div>
+</div>
+<label for="lproblem">Your biggest problem right now *</label>
+<textarea id="lproblem" rows="3" required></textarea>
+<label class="check"><input type="checkbox" id="lconsent">
+<span>I agree you may contact me on WhatsApp about this request. *</span></label>
+<div class="errors" id="leadErrors" role="alert"></div>
+<a class="btn btn-wa" id="waBtn" href="https://wa.me/2348062273394?text=REPORT48%0AName%3A%20%0AOrganisation%3A%20%0ACity%3A%20%0AWhatsApp%3A%20%0ABiggest%20problem%3A%20%0ATool%20result%3A%20%0ASource%3A%20utm_source%3Dlanding_page%26utm_medium%3Dwhatsapp%26utm_campaign%3Dlead_magnet_jan2027%26utm_content%3Dreport48" target="_blank" rel="noopener"
+ data-keyword="REPORT48" data-utm-medium="whatsapp"
+ data-utm-campaign="lead_magnet_jan2027">Send REPORT48 details on WhatsApp</a>
+<p class="small">One button, one step: your details, your check result and
+where you saw this page are already typed in the WhatsApp message.</p>
+</section>
+
+<footer><p class="footlinks"><a href="./">DapDek CBT home</a> · <a href="cbt-pricing.html">CBT pricing</a> · <a href="./#download">Download &amp; free 7-day trial</a></p><p>DAPDEK CBT by DAPDEK Global Ventures · WhatsApp +234 806 227 3394</p><p>&copy; 2026 DAPDEK Global Ventures. All rights reserved. No copying without permission.</p></footer></div>
+<script>const PAGE={keyword:'REPORT48',number:'2348062273394',content:'report48'};
+
+const $=id=>document.getElementById(id);
+const fmt=n=>'₦'+Math.round(n).toLocaleString('en-NG');
+const raw=id=>{const v=parseFloat($(id).value);return isNaN(v)?0:v};
+let toolSummary='Tool not completed yet';
+function show(id,text,summary){const e=$(id);e.style.display='block';e.textContent=text;
+  if(summary){toolSummary=summary;updateWa()}}
+function scoreChecks(name,resultId,label,bands){
+  let s=0,t=0;document.querySelectorAll('input[name="'+name+'"]').forEach(c=>{t+=+c.value;if(c.checked)s+=+c.value});
+  const pct=t?Math.round(s/t*100):0;
+  const msg=pct>=75?bands[0]:pct>=45?bands[1]:bands[2];
+  show(resultId,'Your score: '+s+' / '+t+' ('+pct+'%)\n'+msg,
+       label+' score '+s+'/'+t+' ('+pct+'%)');
+}
+function cleanUtm(v,fallback){return /^[A-Za-z0-9._-]{1,60}$/.test(v||'')?v:fallback}
+function utm(){
+  const q=new URLSearchParams(window.location.search);
+  return {
+    utm_source:cleanUtm(q.get('utm_source'),'landing_page'),
+    utm_medium:cleanUtm(q.get('utm_medium'),'whatsapp'),
+    utm_campaign:cleanUtm(q.get('utm_campaign'),'lead_magnet_jan2027'),
+    utm_content:cleanUtm(q.get('utm_content'),PAGE.content)
+  };
+}
+function field(id){return $(id).value.trim()}
+function buildText(){
+  const u=utm();
+  return PAGE.keyword+'\n'
+    +'Name: '+field('lname')+'\n'
+    +'Organisation: '+field('lorg')+'\n'
+    +'City: '+field('lcity')+'\n'
+    +'WhatsApp: '+field('lwhats')+'\n'
+    +'Biggest problem: '+field('lproblem')+'\n'
+    +'Tool result: '+toolSummary+'\n'
+    +'Source: utm_source='+u.utm_source+'&utm_medium='+u.utm_medium
+    +'&utm_campaign='+u.utm_campaign+'&utm_content='+u.utm_content;
+}
+function updateWa(){
+  const a=$('waBtn');if(!a)return;
+  a.href='https://wa.me/'+PAGE.number+'?text='+encodeURIComponent(buildText());
+}
+function validateLead(){
+  const problems=[];
+  const required=[['lname','your name'],['lorg','your organisation'],
+    ['lcity','your city'],['lwhats','your WhatsApp number'],
+    ['lproblem','your biggest problem']];
+  required.forEach(([id,label])=>{
+    const bad=!field(id);$(id).setAttribute('aria-invalid',bad?'true':'false');
+    if(bad)problems.push('Please enter '+label+'.');
+  });
+  if(field('lwhats')){
+    const digits=field('lwhats').replace(/\D/g,'');
+    const bad=digits.length<10||digits.length>15;
+    $('lwhats').setAttribute('aria-invalid',bad?'true':'false');
+    if(bad)problems.push('Please enter a valid WhatsApp number (10–15 digits, e.g. 0803 000 0000).');
+  }
+  if(!$('lconsent').checked)problems.push('Please tick the consent box so we may reply about this request.');
+  const box=$('leadErrors');
+  if(problems.length){
+    box.style.display='block';
+    box.innerHTML='<strong>Almost there:</strong><ul>'+problems.map(p=>'<li>'+p+'</li>').join('')+'</ul>';
+    const first=required.map(([id])=>id).find(id=>!field(id))
+      ||(field('lwhats')&&$('lwhats').getAttribute('aria-invalid')==='true'?'lwhats':'lconsent');
+    $(first).focus();
+    return false;
+  }
+  box.style.display='none';box.innerHTML='';
+  return true;
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  ['lname','lorg','lcity','lwhats','lproblem'].forEach(id=>{
+    $(id).addEventListener('input',updateWa);
+  });
+  $('waBtn').addEventListener('click',e=>{
+    updateWa();
+    if(!validateLead())e.preventDefault();
+  });
+  updateWa();
+});
+
+function reportCalc(){const ids=['s1','s2','s3','s4','s5','s6'];let total=0,n=0,bad=false;
+ ids.forEach(id=>{const v=$(id).value.trim();if(v!==''){const x=parseFloat(v);
+   if(isNaN(x)||x<0||x>100)bad=true;else{total+=x;n++}}});
+ if(bad){show('reportResult','Please enter scores between 0 and 100 only.');return}
+ if(!n){show('reportResult','Enter at least one subject score.');return}
+ const avg=total/n;let grade,remark;
+ if(avg>=75){grade='A';remark='Excellent'}else if(avg>=65){grade='B';remark='Very good'}
+ else if(avg>=55){grade='C';remark='Good'}else if(avg>=45){grade='D';remark='Fair — needs support'}
+ else if(avg>=40){grade='E';remark='Weak — intervention needed'}else{grade='F';remark='At risk — urgent support'}
+ const totalText=Number.isInteger(total)?String(total):total.toFixed(1);
+ show('reportResult','Subjects entered: '+n+'\nTotal: '+totalText+' / '+(n*100)
+   +'\nAverage: '+avg.toFixed(1)+'%\nGrade: '+grade+' — '+remark,
+   'Report-card sample average '+avg.toFixed(1)+'% (grade '+grade+', '+n+' subjects)')}
+</script><script>document.addEventListener('click',function(e){var a=e.target.closest('a[href*="wa.me"]');if(a&&window.gtag){gtag('event','whatsapp_click',{link_url:a.href,page_path:location.pathname});}});</script></body></html>
